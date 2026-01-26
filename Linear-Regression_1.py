@@ -1,3 +1,6 @@
+#Linear regression tries to learn a straight-line relationship between inputs and output.
+#The goal is simple: find the best weights and bias that minimize error.
+
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -26,6 +29,7 @@ print("Intercept:", c)
 plt.scatter(x, y)
 plt.plot(x, m*x + c)
 plt.show()
+
 
 
 
