@@ -29,6 +29,7 @@ print("Intercept:", c)
 plt.scatter(x, y)
 plt.plot(x, m*x + c)
 plt.show()
+#Linear regression is a supervised learning algorithm used to model the relationship between input variables and an output variable by fitting a straight-line equation to the data.
 
 
 
